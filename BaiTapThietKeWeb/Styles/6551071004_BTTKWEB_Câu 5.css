@@ -1,0 +1,23 @@
+th{
+    color: white;
+    background-color: red;
+
+    border: 1px solid rgb(110, 26, 26)
+    ;
+}
+table{
+        border-collapse: collapse ;
+}
+.td1{
+    color: rgb(255, 22, 22)
+}
+td{
+    border: 1px solid rgb(110, 26, 26)
+}
+h1{
+    text-align: center;
+    color: red;
+}
+div{
+    width: 50%;
+}

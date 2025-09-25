@@ -1,0 +1,31 @@
+.all{
+    display: flex;
+}
+.h1{
+    text-align: center;
+    color: white;
+    background-color: blue;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.cont .p{
+    text-align: center;
+}
+.cont h1{
+    text-align: center;
+}
+.kkk{
+    width: 58%;
+    border: 2px solid black;
+}
+.link{
+    width: 30%;
+    background-color: rgb(0, 238, 255);
+
+}
+.link a{
+    color: blue;
+}
+.cont{
+    padding-left: 10px;
+}

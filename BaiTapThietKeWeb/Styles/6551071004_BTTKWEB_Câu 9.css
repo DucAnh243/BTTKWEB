@@ -1,0 +1,53 @@
+.cont {
+        
+        width: 650px;
+        border: 1px solid #000;
+        background: #ffffcc;
+        padding: 20px;
+    }
+    h2 {
+        text-align: center;
+        color: blue;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    td {
+        border: 2px solid #0696d8;
+    }
+    input[type="text"], select, textarea {
+        padding: 5px;
+        border: 1px solid #ccc;
+        background: #ffffcc;
+    }
+    textarea {
+        width: 95%;
+        height: 60px;
+    }
+
+
+    .ok {
+        display: block;
+        margin: 15px auto;
+        padding: 8px 20px;
+        background: #ccc;
+        border: 1px solid #000;
+        font-weight: bold;
+    }
+    .sc {
+        text-align: center;
+        color: orange;
+        font-weight: bold;
+    }
+   
+    fieldset {
+        border: 2px solid brown;
+        padding: 10px;
+        background: #ffffcc;
+    }
+    legend {
+        color: brown;
+        font-style: italic;
+        font-weight: bold;
+    }

@@ -1,0 +1,118 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+.menu-doc-container {
+    width: 250px;
+    border: 1px solid #ccc;
+    margin-bottom: 50px;
+}
+.menu-doc-container h2 {
+    background-color: #f7941e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.menu-doc li {
+    background-color: #eee;
+    border-bottom: 1px solid #ccc;
+}
+
+.menu-doc li:last-child {
+    border-bottom: none;
+}
+
+.menu-doc li a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+.menu-doc li:hover {
+    background-color: #f7941e;
+}
+
+.menu-doc li:hover a {
+    color: white;
+}
+
+.menu-dacap-container {
+    width: 100%;
+}
+
+.menu-dacap {
+    display: table; 
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    border-top: 2px solid #f7941e;
+    border-bottom: 2px solid #f7941e;
+    position: relative;
+    z-index: 100;
+}
+
+.menu-dacap li {
+    display: table-cell;
+    background-color: #f7941e;
+    border-left: 2px solid #fff;
+    position: relative;
+}
+
+.menu-dacap li:first-child {
+    border-left: none;
+}
+
+.menu-dacap a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+.menu-dacap li:hover > a {
+    background-color: #e58715;
+}
+
+.submenu, .submenu2 {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 200px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.menu-dacap li:hover > .submenu, .submenu li:hover > .submenu2 {
+    display: block;
+}
+
+.submenu li, .submenu2 li {
+    display: block;
+    background-color: #f7941e;
+    border-left: none;
+    border-top: 1px solid #fff;
+}
+
+.submenu li a, .submenu2 li a {
+    text-align: left;
+    white-space: nowrap;
+}
+
+.submenu2 {
+    top: 0;
+    left: 100%;
+}
+

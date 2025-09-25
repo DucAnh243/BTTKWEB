@@ -1,0 +1,22 @@
+h1{
+    color:maroon;
+    font-size: 22px;
+    text-align: center;
+}
+div{
+    width: 20%;
+    border: 1px solid black;
+
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+td{
+    border: 2px solid maroon;
+    background-color: rgb(94, 232, 232);
+}
+input{
+    width: 94%;
+
+}
